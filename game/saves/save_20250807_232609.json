@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-08-07T23:26:09.132512",
+  "display_time": "2025-08-07 23:26:09",
+  "player": {
+    "x": 640,
+    "y": 360,
+    "health": 100,
+    "max_health": 100,
+    "stamina": 100,
+    "max_stamina": 100,
+    "experience": 0,
+    "level": 1,
+    "inventory": {
+      "은전": 50,
+      "검": 1,
+      "약초": 3,
+      "한복": 1
+    },
+    "direction": "down"
+  },
+  "camera": {
+    "x": 0,
+    "y": 0
+  }
+}
